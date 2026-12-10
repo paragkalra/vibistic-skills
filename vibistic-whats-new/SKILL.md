@@ -20,7 +20,7 @@ Check which days already have a file (`ls src/content/whats-new/`) and skip them
 List, per Pacific-time day, every merged PR and every direct commit to the default branch in the app repos that reach visitors. For example, per repo:
 
 ```bash
-# merged PRs (raise --limit if it comes back full)
+# merged PRs (search returns at most 1,000: if it comes back full, split the date range)
 gh pr list --repo vibistic-hq/<repo> --state merged --limit 1000 \
   --search "merged:<FIRST>..<LAST>" --json number,title,mergedAt,mergeCommit
 # every commit on the default branch, all pages, with its time

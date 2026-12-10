@@ -58,6 +58,8 @@ A change in one app often also makes a cross-app doc stale (for example a new ap
 
 ## How to update
 
+The docs live in Claude Docs, so this needs Claude with the Claude Docs connector and its docs skill turned on. With another docs tool, follow the same steps there.
+
 1. **Load the docs skill** (`anthropic-skills:docs`) and follow the docs connector instructions. Read the doc with the docs `read` tool (never web-fetch a claude.ai artifact link).
 2. **Gather facts from the code, the merged PR and your notes**, never from guesswork: numbers (test counts, limits, versions, namespaces), names and dates. Count files with `find ... -name '*.test.*' | wc -l`, not `ls`.
 3. **Edit only what is stale**, in the doc's existing voice: short sentences, plain words, no jargon unexplained, no em dashes (scan every new text for the em dash character, U+2014, before sending). Prefer one `update` per section.
